@@ -1,0 +1,206 @@
+/* body{
+    font-family: "poppins", sans-serif;
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    margin: 0;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.container{
+     background: #fff;
+     padding: 30px;
+     border-radius: 16px;
+     width: 350px;
+     box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3, h4 {
+  text-align: center;
+}
+
+.balance {
+  margin-bottom: 20px;
+}
+
+.inc-exp-container {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.money {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.plus {
+  color: green;
+}
+.minus {
+  color: red;
+}
+
+.list li {
+  background: #f9f9f9;
+  padding: 10px;
+  border-right: 5px solid;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list li.plus {
+  border-color: green;
+}
+
+.list li.minus {
+  border-color: red;
+}
+
+button {
+  width: 100%;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #21618c;
+} */
+
+/* ========== General Page Styling ========== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  height: 100vh;
+  display: flex;
+  justify-content: center;   /* ✅ centers horizontally */
+  align-items: center;       /* ✅ centers vertically */
+  margin: 0;
+}
+
+/* ========== Main Container ========== */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== Headings ========== */
+h1, h2, h3, h4 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* ========== Balance Section ========== */
+.balance {
+  margin-bottom: 20px;
+}
+
+/* ========== Income / Expense Summary ========== */
+.inc-exp-container {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.money {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.plus {
+  color: green;
+}
+
+.minus {
+  color: red;
+}
+
+/* ========== Transaction List ========== */
+.list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.list li {
+  background: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-right: 5px solid;
+}
+
+.list li.plus {
+  border-color: green;
+}
+
+.list li.minus {
+  border-color: red;
+}
+
+/* ✅ Fix for overlapping delete button */
+.list li button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+  flex-shrink: 0; /* prevents button from stretching */
+}
+
+.list li button:hover {
+  background: #c0392b;
+}
+
+/* ========== Buttons ========== */
+button {
+  width: 100%;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #21618c;
+}
+
+/* ========== Inputs ========== */
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
